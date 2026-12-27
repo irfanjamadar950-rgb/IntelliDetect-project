@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+venv/
+.env
+.git
+models/*.onnx
+models/ai_detector_config.json
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep

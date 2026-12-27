@@ -1,0 +1,12 @@
+uploads/
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.png
+__pycache__/
+*.pyc
+venv/
+records.db
+models/*.onnx
+models/ai_detector_config.json
+frames_work_*/
+*.conv16k.wav
